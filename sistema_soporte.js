@@ -1,1 +1,1 @@
-console.log("Oxígeno al 100%");
+console.log("Oxígeno al 10%");
